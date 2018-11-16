@@ -1,3 +1,7 @@
+============
+pyBAMBI wiki
+============
+
 Welcome to the pyBAMBI wiki!
 
-This page is intentionally left self-referential.
+Useful links:
