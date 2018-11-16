@@ -1,6 +1,3 @@
-MultiNest installation
-======================
-
 NB:
 
 - MultiNest will be on github later this week.

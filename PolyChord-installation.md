@@ -1,7 +1,3 @@
-PolyChord installation
-======================
-
-
 ```bash
 git clone https://github.com/PolyChord/PolyChordLite
 cd PolyChordLite

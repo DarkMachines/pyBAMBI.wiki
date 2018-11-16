@@ -1,6 +1,3 @@
-pyBAMBI wiki
-============
-
 Welcome to the pyBAMBI wiki!
 
 Useful links:
