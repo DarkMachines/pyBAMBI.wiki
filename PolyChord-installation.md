@@ -1,6 +1,12 @@
+- You need to install gfortran. On ubuntu
 ```bash
-git clone https://github.com/PolyChord/PolyChordLite
-cd PolyChordLite
+sudo apt-get install gfortran
+```
+- PolyChord can be installed thus:
+
+```bash
+git clone https://github.com/PolyChord/PolyChordLite PolyChord
+cd PolyChord
 make MPI=
 python setup.py install --user
 cd
