@@ -1,10 +1,6 @@
 NB:
 
 - an official MultiNest repository from @farhanferoz will be on github later this week.
-- PyMultiNest has a [two issues](https://github.com/JohannesBuchner/PyMultiNest/pull/119):
-   1. import conflict with pypolychord
-   2. dumper issue
-- Once these are resolved, one should switch to Johannes Buchner's [PyMultiNest](https://github.com/JohannesBuchner/PyMultiNest.git)
 - You need to install gfortran, lapack and blas libraries. On Ubuntu:
 
 ```bash
@@ -20,7 +16,7 @@ cmake ..
 make
 cd ../../
 export LD_LIBRARY_PATH=$PWD/MultiNest/lib:${LD_LIBRARY_PATH}
-git clone https://github.com/williamjameshandley/PyMultiNest.git
+git clone https://github.com/JohannesBuchner/PyMultiNest.git
 cd PyMultiNest
 python setup.py install --user
 cd 
