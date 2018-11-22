@@ -20,6 +20,8 @@ export LD_LIBRARY_PATH=$PWD/MultiNest/lib:${LD_LIBRARY_PATH}
 git clone https://github.com/JohannesBuchner/PyMultiNest.git
 cd PyMultiNest
 python setup.py install --user
+
+
 cd 
 python -c 'import pymultinest'
 ```
