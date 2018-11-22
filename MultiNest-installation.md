@@ -1,7 +1,6 @@
 NB:
 
-- an official MultiNest repository from @farhanferoz will be on github later this week.
-- You need to install gfortran, lapack and blas libraries. On Ubuntu:
+- You need to install gcc, lapack and openblas libraries. On Ubuntu:
 
 ```bash
 sudo apt-get install gfortran liblapack3 libblas3 
@@ -10,7 +9,7 @@ sudo apt-get install gfortran liblapack3 libblas3
 You can install MultiNest with the following commands:
 
 ```bash   
-git clone https://github.com/JohannesBuchner/MultiNest
+git clone https://github.com/farhanferoz/MultiNest
 cd MultiNest/build
 cmake ..
 make
