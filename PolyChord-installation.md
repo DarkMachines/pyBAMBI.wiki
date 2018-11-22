@@ -17,7 +17,7 @@ python -c 'import pypolychord'
 
 You may need to adjust the compilers in `Makefile_gnu`. If in doubt, run `make veryclean` to restart. 
 
-To compile with MPI on linux:
+To compile with MPI:
 ```bash
 make veryclean
 make pypolychord
