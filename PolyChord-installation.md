@@ -23,3 +23,8 @@ make veryclean
 make pypolychord
 CC=mpicc CXX=mpicxx setup.py install --user
 ```
+
+For linux users, it is now possible to install pypolychord via pip
+```bash
+pip install pypolychord
+```
