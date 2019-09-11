@@ -16,7 +16,7 @@ cd MultiNest/build
 cmake ..
 make
 cd ../../
-export LD_LIBRARY_PATH=$PWD/multinest/lib:${LD_LIBRARY_PATH}
+export LD_LIBRARY_PATH=$PWD/MultiNest/lib:${LD_LIBRARY_PATH}
 git clone https://github.com/JohannesBuchner/PyMultiNest.git
 cd PyMultiNest
 python setup.py install --user
