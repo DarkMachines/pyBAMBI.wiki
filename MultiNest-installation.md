@@ -3,7 +3,7 @@ NB:
 - You need to install gcc, lapack and openblas libraries. On Ubuntu:
 
 ```bash
-sudo apt-get install gfortran liblapack3 libblas3 
+sudo apt-get install gfortran liblapacke-dev libblas-dev
 ```
 
 You can install MultiNest with the following commands:
