@@ -10,7 +10,7 @@ You can install MultiNest with the following commands:
 
 ```bash   
 git clone https://github.com/farhanferoz/MultiNest MultiNest_repo
-cp -r MultiNest_repo/MultiNest_v3.11_CMake/multinest MultiNest
+cp -r MultiNest_repo/MultiNest_v3.12_CMake/multinest MultiNest
 mkdir MultiNest/build
 cd MultiNest/build
 cmake ..
